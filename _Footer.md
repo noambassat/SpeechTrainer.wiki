@@ -1,0 +1,1 @@
+[Final doc](https://github.com/noambassat/SpeechTrainer/blob/3e61d006f85d78fffb09277b5e6887bc51679f9e/Powerpoints/Final%20submission%20-%20documentation%20document.docx)
